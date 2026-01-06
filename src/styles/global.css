@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap');
+
+@theme {
+  --font-family: 'Sora', 'Apple Color Emoji', sans-serif;
+  --font-title: 'Poppins', 'NeueMontreal', sans-serif;
+  --color-back-1: #F2F7FF;
+  --color-back-3: #F9FBFC;
+  --color-back-2: #E2EDFF;
+  --color-secondary: #0A0E31;
+  --color-accent-1: #855FCE;
+  --color-accent-2: #27AE60;
+  --color-accent-3: #2F80ED;
+  --color-heading: #031432;
+  --color-paragraph: #6C87AE;
+  --color-blue-1:#3A8EF6;
+  --breakpoint-xs: 400px;
+  --breakpoint-4xl: 1750px;
+}
+
+.back-gradient{
+  background: linear-gradient(96deg, #3A8EF6 -10.84%, #6F3AFA 196.74%);
+}
+

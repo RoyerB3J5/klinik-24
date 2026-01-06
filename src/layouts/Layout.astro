@@ -1,0 +1,135 @@
+---
+// Imports optimizados - solo lo esencial al inicio
+import '../styles/global.css';
+import 'aos/dist/aos.css';
+
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import content from '../content';
+
+---
+
+<!doctype html>
+<html lang="es" class="overflow-x-hidden">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Crítico: CSS inline para evitar FOUC -->
+    <style is:inline>
+      body {
+        visibility: hidden;
+      }
+      body.visible {
+        visibility: visible;
+      }
+    </style>
+    <!-- Preconnect para DNS lookup temprano -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
+    <meta name="generator" content={Astro.generator} />
+    <title>Klinik 24 - Clinic Doctor HealthCare</title>
+    <meta
+      name="description"
+      content="Klinik 24 provides top-notch healthcare services, bringing convenience and care directly to your doorstep."
+    />
+    <!-- SEO additions -->
+    <meta
+      name="keywords"
+      content="Klinik 24, healthcare, clinic, doctor, health services, convenience, quality care"
+    />
+    <meta name="author" content="Klinik 24 - Clinic Doctor HealthCare" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://klinik24.com/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Klinik 24 - Clinic Doctor HealthCare" />
+    <meta
+      property="og:description"
+      content="Klinik 24 provides top-notch healthcare services, bringing convenience and care directly to your doorstep."
+    />
+    <meta property="og:url" content="https://klinik24.com/" />
+    <meta property="og:image" content="/images/hero/fondo.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Klinik24" />
+    <meta name="twitter:title" content="Klinik 24 - Clinic Doctor HealthCare" />
+    <meta
+      name="twitter:description"
+      content="Klinik 24 provides top-notch healthcare services, bringing convenience and care directly to your doorstep."
+    />
+    <meta name="twitter:image" content="/images/hero/fondo.png" />
+
+    <!-- JSON-LD Organization -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Klinik 24 - Clinic Doctor HealthCare",
+        "url": "https://klinik24.com/",
+        "logo": "https://klinik24.com/favicon.svg"
+      }
+    </script>
+  </head>
+  <body
+    class="font-family antialiased overflow-x-hidden bg-[#FFFFFF] flex flex-col justify-center items-center w-screen"
+  >
+    <Header content={content.header} />
+    <main class="flex flex-col w-full items-center">
+      <slot />
+    </main>
+    <Footer content={content.footer} />
+
+    <script>
+      import AOS from 'aos';
+
+      // Función simplificada para inicializar AOS
+      function initAOS() {
+        try {
+          AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100,
+            delay: 100,
+            disable: false, // Habilitar en todos los dispositivos
+          });
+          console.log('AOS inicializado correctamente');
+        } catch (error) {
+          console.error('Error al inicializar AOS:', error);
+        }
+      }
+
+      function showContent() {
+        document.body.classList.add('visible');
+      }
+
+      // Inicialización optimizada pero funcional
+      function initializeApp() {
+        // Mostrar contenido inmediatamente
+        showContent();
+
+        // Inicializar AOS con un pequeño delay
+        setTimeout(() => {
+          initAOS();
+        }, 100);
+      }
+
+      // Inicialización según el estado del documento
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initializeApp);
+      } else {
+        initializeApp();
+      }
+
+      // Fallback garantizado para mostrar contenido
+      setTimeout(showContent, 500);
+    </script>
+  </body>
+</html>
