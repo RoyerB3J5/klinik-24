@@ -2,41 +2,41 @@ export default {
   header: {
     nav: [
       {
-        label: 'Beranda',
-        href: '#beranda',
+        label: 'Inicio',
+        href: '/',
       },
       {
-        label: 'Tentang Kami',
-        href: '#tentang-kami',
+        label: 'Sobre Nosotros',
+        href: '#sobre-nosotros',
       },
       {
-        label: 'Layanan',
-        href: '#layanan',
+        label: 'Servicios',
+        href: '#servicios',
       },
       {
-        label: 'Kontak Kami',
-        href: '#kontak-kami',
+        label: 'Contacto',
+        href: '#contacto',
       },
     ],
     buttons: [
       {
-        label: 'Register Pasien',
-        href: '#',
+        label: 'Citas ',
+        href: '#registro-paciente',
         icon: 'med',
       },
     ],
   },
   hero:{
-    title:"Klinik 24 siap melayani keluhan masyarakat selama 24/7.",
-    description:"Rumah sakit adalah bagian integral dari suatu organisasi sosial dan kesehatan dengan fungsi menyediakan pelayanan paripurna (komprehensif).",
-    button:{
-      label:"Lihat Layanan",
-      href:"#layanan",
+    title:"La Clínica 24 está lista para atender las quejas de la comunidad las 24/7.",
+    description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
+      button:{
+      label:"Ver Servicios",
+      href:"#servicios",
       icon:"med"
     }
   },
   partners:{
-    title:"Partner & Friend",
+    title:"Socios y Amigos",
     images:[
       "partner-1",
       "partner-2",
@@ -47,16 +47,16 @@ export default {
   },
   information:{
     services:{
-      title:"Daftar Layanan",
-      description:"Rumah sakit adalah bagian integral dari suatu organisasi sosial dan kesehatan dengan fungsi menyediakan pelayanan paripurna (komprehensif).",
+      title:"Lista de Servicios",
+      description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
       items:[
         {
-          title:"Apotek 24 Jam",
-          description:"Toko tempat meramu dan menjual obat berdasarkan resep dokter serta memperdagangkan barang medis",
+          title:"Farmacia 24 horas",
+          description:"Tienda donde se preparan y venden medicamentos con receta médica y se comercializan productos médicos",
           buttons:[
             {
               label:"Reservasi",
-              href:"#",
+              href:"#reservas",
               icon:"whatsapp"
             }
           ],
@@ -64,8 +64,8 @@ export default {
           color:"accent-1"
         },
         {
-          title:"Medical Check Up",
-          description:"Toko tempat meramu dan menjual obat berdasarkan resep dokter serta memperdagangkan barang medis",
+          title:"Chequeo Médico",
+          description:"Tienda donde se preparan y venden medicamentos con receta médica y se comercializan productos médicos",
           buttons:[
             {
               label:"Reservasi",
@@ -77,8 +77,8 @@ export default {
           color:"accent-2"
         },
         {
-          title:"Professional Doctor",
-          description:"Toko tempat meramu dan menjual obat berdasarkan resep dokter serta memperdagangkan barang medis",
+          title:"Doctor Profesional",
+          description:"Tienda donde se preparan y venden medicamentos con receta médica y se comercializan productos médicos",
           buttons:[
             {
               label:"Reservasi",
@@ -92,36 +92,36 @@ export default {
       ]
     },
     ubication:{
-      title:"Pelayanan terbaik dari parah Ahli Medis",
-      description:"Rumah sakit adalah bagian integral dari suatu organisasi sosial dan kesehatan dengan fungsi menyediakan pelayanan paripurna (komprehensif).",
-      button:{
+      title:"El mejor servicio de profesionales médicos",
+      description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
+        button:{
         label:"Reservasi",
-        href:"#",
+        href:"#reservas",
         icon:"whatsapp"
       }
     },
     instalation:{
-      title:"Fasilitas Mewah yang memanusiakan manusia",
-      description:"Rumah sakit adalah bagian integral dari suatu organisasi sosial dan kesehatan dengan fungsi menyediakan pelayanan paripurna (komprehensif).",
+      title:"Instalaciones lujosas que humanizan a las personas",
+      description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
       button:{
         label:"Reservasi",
-        href:"#",
+        href:"#reservas",
         icon:"whatsapp"
       }
     },
     reserves:{
-      title:"Reservasi Pelayanan kami sekarang",
-      description:"Rumah sakit adalah bagian integral dari suatu organisasi sosial dan kesehatan dengan fungsi menyediakan pelayanan paripurna (komprehensif).",
+      title:"Reservación de nuestros servicios ahora",
+      description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
       button:{
         label:"Reservasi",
-        href:"#",
+        href:"#reservas",
         icon:"whatsapp"
       },
       color:"white"
     },
     testimionals:{
-      title:"Testimonial by Pasien",
-      description:"Rumah sakit adalah bagian integral dari suatu organisasi sosial dan kesehatan dengan fungsi menyediakan pelayanan paripurna (komprehensif).",
+      title:"Testimonios de Pacientes",
+      description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
       items:[
         {
           description:"Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
@@ -149,39 +149,39 @@ export default {
   footer:{
     description:"Jl. Lebak Bulus I Kav. 29 Cilandak Jakarta Selatan, DKI Jakarta, Indonesia 12340",
     icons:[
-      {
-        icon:"facebook",
-        href:"#"
-      },
-      {
-        icon:"instagram",
-        href:"#"
-      },
-      {
-        icon:"tiktok",
-        href:"#"
-      },
+        {
+          icon:"facebook",
+          href:"#"
+        },
+        {
+          icon:"instagram",
+          href:"#"
+        },
+        {
+          icon:"tiktok",
+          href:"#"
+        },
     ],
     nav: [
       {
-        label: 'Beranda',
-        href: '#beranda',
+        label: 'Inicio',
+        href: '#inicio',
       },
       {
-        label: 'Tentang Kami',
-        href: '#tentang-kami',
+        label: 'Sobre Nosotros',
+        href: '#sobre-nosotros',
       },
       {
-        label: 'Layanan',
-        href: '#layanan',
+        label: 'Servicios',
+        href: '#servicios',
       },
       {
-        label: 'Kontak Kami',
-        href: '#kontak-kami',
+        label: 'Contacto',
+        href: '#contacto',
       },
     ],
     contacts:{
-      title:"Kontak Kami",
+      title:"Contacto",
       items:[
         {
           label:"+626564465455",

@@ -1,0 +1,29 @@
+---
+import Button from '../components/Button.astro';
+
+type Content = typeof import('../content.ts').default;
+type HeroContent = Content['hero'];
+interface Props {
+  content: HeroContent;
+}
+const { content } = Astro.props as Props;
+---
+<section class="w-full h-auto bg-back-1 flex justify-center items-center">
+  <div class="h-full w-full max-w-screen md:max-w-7xl flex flex-col sm:flex-row gap-10 sm:gap-2 md:gap-0 justify-center sm:justify-between items-center px-5 xl:px-0 pt-24 sm:pt-36.25 pb-10">
+    <div class="flex flex-col justify-center items-center sm:items-start gap-5 sm:gap-10 w-auto max-w-none sm:max-w-[55%]">
+      <div class="flex flex-col justify-center items-center sm:items-start gap-4">
+        <h1 class="font-title text-[36px] sm:text-[40px] font-bold leading-[120%] title-color text-center sm:text-start">{content.title}</h1>
+        <p class="text-[16px] font-normal leading-[150%] text-paragraph text-center sm:text-start">{content.description}</p>
+      </div>
+      <Button
+        text={content.button.label}
+        textClass="text-[18px] sm:text-[18px] text-white font-semibold"
+        href={`/${content.button.href}`}
+        iconName={content.button.icon}
+        iconClass="text-white"
+        extraBtnClass='gap-2'
+      />
+    </div>
+    <img src="/images/hero-1.webp" alt="Imagen Hero Klinik 24" class="w-full sm:w-[45%] h-auto  object-contain max-w-125.25" width="501" height="614" decoding="async" loading="eager" />
+  </div>
+</section>
