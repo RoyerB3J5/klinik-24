@@ -14,12 +14,12 @@ const colorBg: Record<string, string> = {
 };
 ---
 
-<section class="w-full h-auto flex flex-col justify-center items-center gap-10 max-w-none sm:max-w-159.75 md:max-w-none">
+<section class="w-full h-auto flex flex-col justify-center items-center gap-10 max-w-none sm:max-w-159.75 md:max-w-none" id="servicios">
   <div class="flex flex-col md:flex-row justify-center md:justify-between items-center md:items-start w-full gap-5 md:gap-0">
     <h2 class="text-[32px] font-semibold text-heading">{content.title}</h2>
     <p class="text-paragraph text-[16px] leading-[150%] font-normal max-w-none md:max-w-[40%] text-center md:text-start">{content.description}</p>
   </div>
-  <div class="grid grid-cols-1 md:grid-cols-3 w-full h-full gap-9">
+  <div class="grid grid-cols-1 md:grid-cols-3 w-full h-full gap-9" data-aos="zoom-in" >
     {content.items.map((item) => (
       <div class="flex flex-col justify-center items-start gap-6 p-8 rounded-3xl item-shadow bg-white w-full">
         <div class={`w-20 h-20 rounded-full flex justify-center items-center ${colorBg[item.color] ?? 'bg-gray-100/10'}`}>

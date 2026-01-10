@@ -3,19 +3,19 @@ export default {
     nav: [
       {
         label: 'Inicio',
-        href: '/',
-      },
-      {
-        label: 'Sobre Nosotros',
-        href: '#sobre-nosotros',
+        href: '#inicio',
       },
       {
         label: 'Servicios',
         href: '#servicios',
       },
       {
-        label: 'Contacto',
-        href: '#contacto',
+        label: 'Sobre Nosotros',
+        href: '#sobre-nosotros',
+      },
+      {
+        label: 'Testimonios',
+        href: '#testimonios',
       },
     ],
     buttons: [
@@ -48,8 +48,8 @@ export default {
           description:"Tienda donde se preparan y venden medicamentos con receta médica y se comercializan productos médicos",
           buttons:
             {
-              label:"Reservas",
-              href:"#reservas",
+              label:"Citas",
+              href:"#citas",
               icon:"whatsapp"
             }
           ,
@@ -61,8 +61,8 @@ export default {
           description:"Tienda donde se preparan y venden medicamentos con receta médica y se comercializan productos médicos",
           buttons:
             {
-              label:"Reservas",
-              href:"#",
+              label:"Citas",
+              href:"#citas",
               icon:"whatsapp"
             }
           ,
@@ -74,8 +74,8 @@ export default {
           description:"Tienda donde se preparan y venden medicamentos con receta médica y se comercializan productos médicos",
           buttons:
             {
-              label:"Reservas",
-              href:"#",
+              label:"Citas",
+              href:"#citas",
               icon:"whatsapp"
             }
           ,
@@ -88,8 +88,8 @@ export default {
       title:"El mejor servicio de profesionales médicos",
       description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
         button:{
-        label:"Reservas",
-        href:"#reservas",
+        label:"Citas",
+        href:"#citas",
         icon:"whatsapp"
       }
     },
@@ -106,8 +106,8 @@ export default {
       title:"Reservación de nuestros servicios ahora",
       description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
       button:{
-        label:"Reservasi",
-        href:"#reservas",
+        label:"Citas",
+        href:"#citas",
         icon:"whatsapp"
       },
       color:"white"
@@ -117,60 +117,61 @@ export default {
       description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
       items:[
         {
-          description:"Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
-          name:"Rifki Abdurachman",
+          description:"Llegué con mucho miedo y salí con la tranquilidad de saber que estuve en buenas manos. El equipo me explicó todo con paciencia y el tratamiento fue efectivo.",
+          name:"María González",
           image:"testimonial-1"
         },
         {
-          description:"Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
-          name:"Rifki Abdurachman",
+          description:"El seguimiento después de mi consulta fue excelente. Me llamaron para verificar mi recuperación y mostraron verdadera preocupación por mi bienestar.",
+          name:"Juan Pérez",
           image:"testimonial-1"
         },
         {
-          description:"Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
-          name:"Rifki Abdurachman",
+          description:"Atención rápida y profesional. Gracias a la dedicación del personal pude resolver mi problema en una sola visita. Recomendados 100%.",
+          name:"Ana Rodríguez",
           image:"testimonial-1"
         },
         {
-          description:"Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",
-          name:"Rifki Abdurachman",
+          description:"El trato fue humano y cercano; me sentí escuchado y respetado en todo momento. Volvería sin dudarlo si necesitara atención médica nuevamente.",
+          name:"Carlos Morales",
           image:"testimonial-1"
         },
       ]
     },
   },
   footer:{
-    description:"Jl. Lebak Bulus I Kav. 29 Cilandak Jakarta Selatan, DKI Jakarta, Indonesia 12340",
+    description:"Calle Mayor 123, Centro <br/> Trujillo, Perú 13001",
     icons:[
         {
           icon:"facebook",
           href:"#"
         },
         {
-          icon:"instagram",
+          icon:"youtube",
           href:"#"
         },
         {
-          icon:"tiktok",
+          icon:"whatsapp",
           href:"#"
         },
     ],
+    navTitle:"Navegación",
     nav: [
       {
         label: 'Inicio',
         href: '#inicio',
       },
       {
-        label: 'Sobre Nosotros',
-        href: '#sobre-nosotros',
-      },
-      {
         label: 'Servicios',
         href: '#servicios',
       },
       {
-        label: 'Contacto',
-        href: '#contacto',
+        label: 'Sobre Nosotros',
+        href: '#sobre-nosotros',
+      },
+      {
+        label: 'Testimonios',
+        href: '#testimonios',
       },
     ],
     contacts:{

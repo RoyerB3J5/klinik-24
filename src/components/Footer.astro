@@ -1,0 +1,51 @@
+---
+import { Icon } from 'astro-icon/components';
+
+type Content = typeof import('../content.ts').default;
+type FooterContent = Content['footer'];
+interface Props {
+  content: FooterContent;
+}
+const { content } = Astro.props as Props;
+---
+<footer class="bg-secondary flex flex-col justify-center items-center w-full pt-16 pb-12">
+  <div class="h-full w-full max-w-screen md:max-w-7xl flex flex-col gap-10 justify-center items-center px-5 xl:px-0">
+    <div class="flex flex-col sm:flex-row justify-between items-center w-full gap-14 sm:gap-0">
+      <div class="flex flex-col justify-center items-center sm:items-start gap-6">
+        <img src="/images/logo-2.png" alt="Logo de Klinik 24" width="177" height="47" class="w-44.25 h-auto">
+        <p class="text-[16px] text-white font-title font-light italic text-center sm:text-start" set:html={content.description}></p>
+        <div class="flex justify-center items-center gap-8">
+          {content.icons.map((icon)=>(
+            <a href={icon.href} class="cursor-pointer">
+              <Icon name={icon.icon} class="w-8 h-8"/>
+            </a>
+          ))}
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row justify-center items-center sm:items-start gap-14 sm:gap-20 md:gap-30">
+        <div class="flex flex-col justify-start items-center sm:items-start gap-6">
+          <h4 class="text-[20px] font-title font-semibold leading-[100%] text-white">{content.navTitle}</h4>
+          <div class="flex flex-col justify-start items-center sm:items-start gap-5">
+            {
+              content.nav.map((item) => (
+                <a href={item.href} class="text-[16px] font-normal leading-[100%] text-white/80 hover:text-white cursor-pointer">{item.label}</a>
+              ))
+            }
+          </div>
+        </div>
+        <div class="flex flex-col justify-start items-center sm:items-start gap-6">
+          <h4 class="text-[20px] font-title font-semibold leading-[100%] text-white">{content.contacts.title}</h4>
+          <div class="flex flex-col justify-start items-center sm:items-start gap-5">
+            {
+              content.contacts.items.map((item) => (
+                <a href={item.href} class="text-[16px] font-normal leading-[100%] text-white/80 hover:text-white cursor-pointer">{item.label}</a>
+              ))
+            }
+          </div>
+        </div>    
+      </div>
+    </div>
+    <hr class="w-full h-0.5 bg-white/70"/>
+    <p class="text-[16px] text-white font-normal leading-[100%]">{content.copy}</p>
+  </div>
+</footer>
