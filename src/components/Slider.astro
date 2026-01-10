@@ -1,0 +1,35 @@
+---
+interface CarouselItem {
+  url: string;
+  alt: string;
+  width: number;
+  height: number;
+}
+interface InfiniteCarouselProps {
+  carousel: CarouselItem[];
+}
+const { carousel } = Astro.props as InfiniteCarouselProps;
+---
+
+<div
+  class='slider flex items-center mb-0 sm:mb-2 mt-0 sm:mt-2'
+  style='--width: 150px; --height: 95px; --quantity:5 ;'
+>
+  <div class='list py-2 sm:py-6'>
+    {
+      carousel.map((item, index) => (
+        <div class='item' style={`--position: ${index + 1};`}>
+          <img
+            src={`/images/${item.url}.png`}
+            alt={item.alt}
+            width={item.width}
+            height={item.height}
+            class='object-contain w-full h-full'
+            loading='lazy'
+            decoding='async'
+          />
+        </div>
+      ))
+    }
+  </div>
+</div>

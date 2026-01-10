@@ -1,0 +1,25 @@
+---
+type Content = typeof import('../content.ts').default;
+type TestimonialsContent = Content['information']['testimonials'];
+interface Props {
+  content: TestimonialsContent;
+}
+const { content } = Astro.props as Props;
+---
+<div class="w-full flex flex-col justify-center items-center gap-10 max-w-none sm:max-w-159.75 md:max-w-none">
+  <div class="flex flex-col justify-center items-center gap-4 max-w-169">
+    <h3 class="text-heading font-title leading-[100%] font-semibold text-[32px] text-center">{content.title}</h3>
+    <p class="text-[16px] leading-[150%] text-paragraph font-normal text-center">{content.description}</p>
+  </div>
+  <div class="w-full grid grid-cols-1 md:grid-cols-2 justify-center items-center gap-10">
+    {content.items.map((item)=>(
+      <div class="w-full flex flex-col justify-center items-start bg-white rounded-4xl item-shadow p-8 gap-8">
+        <p class="text-[20px] text-paragraph font-title font-light italic">{item.description}</p>
+        <div class="w-full flex justify-start items-center gap-4">
+          <img src={`/images/${item.image}.png`} alt="Imagen de Cliente" width="72" height="72" class="w-18 h-18 rounded-full" decoding="async" loading="lazy" />
+          <p class="text-[20px] font-title text-blue-1 leading-[100%] font-medium">{item.name}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+</div>

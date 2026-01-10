@@ -1,0 +1,23 @@
+---
+import Instalation from './Instalation.astro';
+import Reserves from './Reserves.astro';
+import Services from './Services.astro';
+import Testimonials from './Testimonials.astro';
+import Ubication from './Ubication.astro';
+
+type Content = typeof import('../content.ts').default;
+type InformationContent = Content['information'];
+interface Props {
+  content: InformationContent;
+}
+const { content } = Astro.props as Props;
+---
+<section class="w-full h-auto bg-back-3 flex justify-center items-center ">
+  <div class="h-full w-full max-w-screen md:max-w-7xl flex flex-col gap-20 md:gap-36 justify-center items-center px-5 xl:px-0 py-20 md:pt-30 md:pb-40">
+    <Services content={content.services}/>
+    <Ubication content={content.ubication}/>
+    <Instalation content={content.instalation}/>
+    <Reserves content={content.reserves}/>
+    <Testimonials content={content.testimonials}/>
+  </div>
+</section>

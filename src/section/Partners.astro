@@ -1,0 +1,22 @@
+---
+import Slider from '../components/Slider.astro';
+type Content = typeof import('../content.ts').default;
+type PartnersContent = Content['partners'];
+interface Props {
+  content: PartnersContent;
+}
+const { content } = Astro.props as Props;
+const carousel = [
+  { url: 'partner-1', alt: 'Partner 1', width: 300, height: 218 },
+  { url: 'partner-2', alt: 'Partner 2', width: 300, height: 228 },
+  { url: 'partner-3', alt: 'Partner 3', width: 300, height: 249 },
+  { url: 'partner-4', alt: 'Partner 4', width: 300, height: 89 },
+  { url: 'partner-5', alt: 'Partner 5', width: 300, height: 75 },
+];
+---
+<section class="w-full h-auto bg-back-2 flex justify-center items-center ">
+  <div class="h-full w-full max-w-screen md:max-w-7xl flex flex-col gap-6 justify-center items-center px-5 xl:px-0 py-12">
+    <h2 class="text-center text-[32px] font-title font-semibold text-heading/80">{content.title}</h2>
+    <Slider carousel={carousel} />
+  </div>
+</section>

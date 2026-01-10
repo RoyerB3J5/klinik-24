@@ -78,7 +78,7 @@ const lang = match ? match[1] : 'en';
         href={`/${content?.buttons[0].href}`}
         iconName={content?.buttons[0].icon}
         iconClass="text-white"
-        extraBtnClass='gap-2 hidden sm:block'
+        extraBtnClass='gap-2 hidden sm:flex'
       />
 
       <div class="flex lg:hidden justify-center items-center gap-7">
@@ -342,7 +342,7 @@ const lang = match ? match[1] : 'en';
 
         if (currentScroll > lastScroll && currentScroll > 100) {
           // Scroll hacia abajo: escondemos el header completo
-          header.style.transform = 'translateY(-120%)';
+          header.style.transform = 'translateY(-130%)';
         } else {
           // Scroll hacia arriba: lo mostramos
           header.style.transform = 'translateY(0)';

@@ -1,0 +1,43 @@
+---
+import Button from '../components/Button.astro';
+
+type Content = typeof import('../content.ts').default;
+type ServicesContent = Content['information']['services'];
+interface Props {
+  content: ServicesContent;
+}
+const { content } = Astro.props as Props;
+const colorBg: Record<string, string> = {
+  'accent-1': 'bg-accent-1/10',
+  'accent-2': 'bg-accent-2/10',
+  'accent-3': 'bg-accent-3/10',
+};
+---
+
+<section class="w-full h-auto flex flex-col justify-center items-center gap-10 max-w-none sm:max-w-159.75 md:max-w-none">
+  <div class="flex flex-col md:flex-row justify-center md:justify-between items-center md:items-start w-full gap-5 md:gap-0">
+    <h2 class="text-[32px] font-semibold text-heading">{content.title}</h2>
+    <p class="text-paragraph text-[16px] leading-[150%] font-normal max-w-none md:max-w-[40%] text-center md:text-start">{content.description}</p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 w-full h-full gap-9">
+    {content.items.map((item) => (
+      <div class="flex flex-col justify-center items-start gap-6 p-8 rounded-3xl item-shadow bg-white w-full">
+        <div class={`w-20 h-20 rounded-full flex justify-center items-center ${colorBg[item.color] ?? 'bg-gray-100/10'}`}>
+          <img src={`/images/${item.icon}.svg`} alt="Imagenes de servicios" class="w-10 h-10" width="40" height="40" decoding="async" loading="lazy" />
+        </div>
+        <div class="flex flex-col justify-center items-start gap-3 w-full">
+          <h3 class="font-heading text-[24px] font-medium leading-[87.5%] text-dark">{item.title}</h3>
+          <p class="text-paragraph text-[14px] font-normal leading-[143%]">{item.description}</p>
+        </div>
+        <Button
+          text={item.buttons.label}
+          textClass="text-[18px] sm:text-[18px] text-white font-semibold leading-[100%]"
+          href={`/${item.buttons.href}`}
+          iconName={item.buttons.icon}
+          iconClass="text-white"
+          extraBtnClass='gap-8 w-full'
+        />        
+      </div>
+    ))}
+  </div>
+</section>

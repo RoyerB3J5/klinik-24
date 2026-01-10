@@ -37,13 +37,6 @@ export default {
   },
   partners:{
     title:"Socios y Amigos",
-    images:[
-      "partner-1",
-      "partner-2",
-      "partner-3",
-      "partner-4",
-      "partner-5",
-    ]
   },
   information:{
     services:{
@@ -53,39 +46,39 @@ export default {
         {
           title:"Farmacia 24 horas",
           description:"Tienda donde se preparan y venden medicamentos con receta médica y se comercializan productos médicos",
-          buttons:[
+          buttons:
             {
-              label:"Reservasi",
+              label:"Reservas",
               href:"#reservas",
               icon:"whatsapp"
             }
-          ],
+          ,
           icon:"service-1",
           color:"accent-1"
         },
         {
           title:"Chequeo Médico",
           description:"Tienda donde se preparan y venden medicamentos con receta médica y se comercializan productos médicos",
-          buttons:[
+          buttons:
             {
-              label:"Reservasi",
+              label:"Reservas",
               href:"#",
               icon:"whatsapp"
             }
-          ],
+          ,
           icon:"service-2",
           color:"accent-2"
         },
         {
           title:"Doctor Profesional",
           description:"Tienda donde se preparan y venden medicamentos con receta médica y se comercializan productos médicos",
-          buttons:[
+          buttons:
             {
-              label:"Reservasi",
+              label:"Reservas",
               href:"#",
               icon:"whatsapp"
             }
-          ],
+          ,
           icon:"service-3",
           color:"accent-3"
         }
@@ -95,7 +88,7 @@ export default {
       title:"El mejor servicio de profesionales médicos",
       description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
         button:{
-        label:"Reservasi",
+        label:"Reservas",
         href:"#reservas",
         icon:"whatsapp"
       }
@@ -104,7 +97,7 @@ export default {
       title:"Instalaciones lujosas que humanizan a las personas",
       description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
       button:{
-        label:"Reservasi",
+        label:"Reservas",
         href:"#reservas",
         icon:"whatsapp"
       }
@@ -119,7 +112,7 @@ export default {
       },
       color:"white"
     },
-    testimionals:{
+    testimonials:{
       title:"Testimonios de Pacientes",
       description:"El hospital es parte integral de una organización social y de salud con la función de proporcionar servicios completos (integrales).",
       items:[
